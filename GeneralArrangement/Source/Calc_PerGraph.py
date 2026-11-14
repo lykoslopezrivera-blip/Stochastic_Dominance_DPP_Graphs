@@ -3,18 +3,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 def validate_adjacency_matrix(adjacency_matrix):
-    """
-    Verifica que adjacency_matrix corresponda a un grafo simple no dirigido:
-    - Es cuadrada.
-    - Todas las entradas son 0 o 1.
-    - La diagonal es nula (sin lazos).
-    - Es simétrica (grafo no dirigido).
 
-    Lanza ValueError con un mensaje específico si alguna condición falla.
-    """
     n = len(adjacency_matrix)
 
-    # 1. Debe ser cuadrada.
+ 
     for i, row in enumerate(adjacency_matrix):
         if len(row) != n:
             raise ValueError(
@@ -22,7 +14,7 @@ def validate_adjacency_matrix(adjacency_matrix):
                 f"{len(row)}, se esperaba {n}."
             )
 
-    # 2. Entradas solo 0 o 1.
+   
     for i in range(n):
         for j in range(n):
             val = adjacency_matrix[i][j]
@@ -32,7 +24,6 @@ def validate_adjacency_matrix(adjacency_matrix):
                     f"Se esperaban únicamente valores 0 o 1."
                 )
 
-    # 3. Diagonal nula (sin lazos).
     for i in range(n):
         if adjacency_matrix[i][i] != 0:
             raise ValueError(
@@ -40,7 +31,7 @@ def validate_adjacency_matrix(adjacency_matrix):
                 f"{adjacency_matrix[i][i]}. El grafo no debe tener lazos."
             )
 
-    # 4. Simetría (grafo no dirigido).
+  
     for i in range(n):
         for j in range(i + 1, n):
             if adjacency_matrix[i][j] != adjacency_matrix[j][i]:

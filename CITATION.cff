@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: Higuita-Diaz
+  given-names: Robinson
+  orcid: "https://orcid.org/0000-0003-3305-0381"
+- family-names: López
+  given-names: Lykos
+  orcid: "https://orcid.org/0009-0009-1075-8409"
+- family-names: Roldán-Correa
+  given-names: Alejandro
+  orcid: "https://orcid.org/0000-0003-1817-2583"
+title: "Random Sequential Adsorption versus the Uniform Ensemble of Jammed Configurations: Stochastic Dominance on Graphs"
+version: 1.0.0
+url: "https://github.com/lykoslopezrivera-blip/Stochastic_Dominance_DPP_Graphs"
+repository-code: "https://github.com/lykoslopezrivera-blip/Stochastic_Dominance_DPP_Graphs"
+license: MIT
+keywords:
+- random sequential adsorption
+- discrete parking process
+- stochastic dominance
+- maximal independent sets
+- graph theory
+- statistical physics
+references:
+- type: article
+  title: "Random Sequential Adsorption versus the Uniform Ensemble of Jammed Configurations: Stochastic Dominance on Graphs"
+  authors:
+  - family-names: Higuita-Diaz
+    given-names: Robinson
+  - family-names: López
+    given-names: Lykos
+  - family-names: Roldán-Correa
+    given-names: Alejandro
