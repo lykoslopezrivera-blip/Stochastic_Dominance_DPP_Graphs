@@ -17,9 +17,9 @@ The repository contains the exact computations used in the paper to compare the 
 ## Repository structure
 ```text
 Stochastic_Dominance_DPP_Graphs/
-├── GeneralArrangement/
+├── GeneralArrangement (Section 4-6)/
 │   ├── Notebooks/
-│   │   └── StructureAndExamples.ipynb   # Single-graph analysis & visualization
+│   │   └── Verifications.ipynb   # Single-graph analysis & visualization
 │   └── Source/
 │       ├── Calc_PerGraph.py             # Core: exact enumeration & dominance check
 │       ├── GeneralSearch.py             # Exhaustive search via nauty/geng
@@ -30,9 +30,9 @@ Stochastic_Dominance_DPP_Graphs/
 │   └── Source/
 │       ├── RandomGraph.py               # Random connected graph generator (Δ≤3)
 │       └── Verify_General_D_1.py        # Fast DP verification for D₁
-├── LinearArrangement/
-│   ├── Estimates_EN.ipynb
-│   └── r_n_monoticity.ipynb
+├── LinearArrangement (Section 3)/
+│   ├── Estimates_Section_3-4.ipynb
+│   └── LikelihoodMonotonicity.ipynb
 ├── requirements.txt
 ├── .gitignore
 └── README.md
