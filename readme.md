@@ -6,7 +6,8 @@
 
 Code accompanying the paper **"Random Sequential Adsorption versus the Uniform Ensemble of Jammed Configurations: Stochastic Dominance on Graphs"** by Robinson Higuita-Diaz, Lykos López and Alejandro Roldán-Correa.
 
-The repository contains the exact computations used in the paper to compare the *sequential* and *static* models of the discrete parking process (unfriendly seating problem) on arbitrary finite simple graphs: enumeration of all graphs up to a given size, exact distributions of the number of occupied vertices, stochastic dominance checks, counterexample search, and the numerical evidence behind the proof of the main theorem in the paper and the conjecture on graphs of maximum degree at most 3.
+The repository contains the exact computations used in the paper to compare the *sequential* and *static* models of the discrete parking process (unfriendly seating problem) on arbitrary finite simple graphs: enumeration of all graphs up to a given size, exact distributions of the number of occupied vertices, stochastic dominance checks, counterexample search, and the numerical evidence behind the proof of the main theorem in the paper.
+
 ## Authors
 
 - Robinson Higuita-Diaz
@@ -23,13 +24,8 @@ Stochastic_Dominance_DPP_Graphs/
 │   └── Source/
 │       ├── Calc_PerGraph.py             # Core: exact enumeration & dominance check
 │       ├── GeneralSearch.py             # Exhaustive search via nauty/geng
-│       └── Graph.py                     # Visualization (auxiliary)
-├── Conjecture/
-│   ├── Notebooks/
-│   │   └── verification.ipynb           # Random Δ≤3 graph verification
-│   └── Source/
-│       ├── RandomGraph.py               # Random connected graph generator (Δ≤3)
-│       └── Verify_General_D_1.py        # Fast DP verification for D₁
+│       ├── Graph.py                     # Visualization (auxiliary)
+|       └── maxdegree.py                 # Exhaustive search via nauty/geng for max degree 3
 ├── LinearArrangement (Section 3)/
 │   ├── Estimates_Section_3-4.ipynb
 │   └── LikelihoodMonotonicity.ipynb
